@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Beacon Cut lighthouse logo</title>
+  <path fill="#12304A" d="M256 34 180 92h152L256 34Z"/>
+  <rect x="196" y="92" width="120" height="92" rx="10" fill="#F4B942"/>
+  <path fill="#12304A" d="M180 176h152v28H180zM211 204h90l37 274H174l37-274Z"/>
+  <path fill="#F7F3E8" d="m204 258 106 44 7 52-120-50 7-46Zm-14 101 136 57 7 52-150-63 7-46Z"/>
+  <path fill="#12304A" d="M151 478h210v20H151z"/>
+  <path fill="#F7F3E8" d="M238 112h36v52h-36z"/>
+</svg>
